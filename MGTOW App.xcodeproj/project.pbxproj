@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		78C58DA230BE064C00389745 /* mgtow_flag_wave_rc.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 78C58DA130BE064C00389745 /* mgtow_flag_wave_rc.mp4 */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		781ED31C2F6B187600F9AFA3 /* MGTOW_App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MGTOW_App.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		78C58DA130BE064C00389745 /* mgtow_flag_wave_rc.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = mgtow_flag_wave_rc.mp4; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		781ED3132F6B187600F9AFA3 = {
 			isa = PBXGroup;
 			children = (
+				78C58DA130BE064C00389745 /* mgtow_flag_wave_rc.mp4 */,
 				781ED31E2F6B187600F9AFA3 /* MGTOW App */,
 				781ED31D2F6B187600F9AFA3 /* Products */,
 			);
@@ -78,7 +84,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2600;
-				LastUpgradeCheck = 2600;
+				LastUpgradeCheck = 2660;
 				TargetAttributes = {
 					781ED31B2F6B187600F9AFA3 = {
 						CreatedOnToolsVersion = 26.0.1;
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				78C58DA230BE064C00389745 /* mgtow_flag_wave_rc.mp4 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -184,6 +191,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -241,6 +249,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -267,7 +276,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "igormgtow.MGTOW-App";
 				PRODUCT_NAME = MGTOW_App;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -301,7 +310,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "igormgtow.MGTOW-App";
 				PRODUCT_NAME = MGTOW_App;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;

@@ -7,6 +7,7 @@
 
 import SwiftUI
 import UIKit
+import AVKit /* the video playing part */
 
 /* The ContentView segment is the main segment of the application, providing for NavigationStack to be present,
  which allows for links to be created to other views, which are in the code below. This segment here just links
@@ -48,6 +49,10 @@ struct ContentView: View {
                     Text("").font(.system(size: 25))
                     NavigationLink(destination: Websites()) {
                         Text("MGTOW Websites.").font(.system(size: 25))
+                    }
+                    Text("").font(.system(size: 25))
+                    NavigationLink(destination: MGTOW_Flag()) {
+                        Text("Flag.").font(.system(size: 25))
                     }
                     Text("").font(.system(size: 25))
                     NavigationLink(destination: Credits()) {
@@ -127,6 +132,7 @@ struct FAQ: View {
     @State private var isExpanded8 = false
     @State private var isExpanded9 = false
     @State private var isExpanded10 = false
+    @State private var isExpanded11 = false
     var body: some View {
         ScrollView {
             DisclosureGroup(isExpanded: $isExpanded1) {
@@ -182,7 +188,7 @@ struct FAQ: View {
             }
             DisclosureGroup(isExpanded: $isExpanded8) {
                 VStack {
-                    Text("If you have watched a Hammerhand stream at least once, you will note that the one thing thats always said is the phrase \"Control your biology\" and the reason for that can be explained simply by looking at what happens, if you don't. Take former CEO of NVIDIA Jensen Huang, and the situation that led to him resigning. He was caught having multiple affairs with others, and with said affairs also including involvement by chinese honey pot spies, which is bad when it comes to protecting trade secrets. In another case, take Cornell University and the cornell 7 case, where the inability of 7 men to do the most basic of self control and self discipline, has resulted in their undoing, resulting in needless suffering. In both cases, had the principle of controlling your biology been adopted and implemented, Jensen Huang would have still been a CEO, and the Cornell 7 case would not have happened. This is why in MGTOW, being able to control your biology, and think with your brain, is very important, and a basic thing that helps all MGTOWs in life.").font(.system(size: 14))
+                    Text("If you have watched a Hammerhand stream at least once, you will note that the one thing thats always said is the phrase \"Control your biology\" and the reason for that can be explained simply by looking at what happens, if you don't. Take the CEO of NVIDIA Jensen Huang, and the situation that led to him resigning recently before being reinstated for example. He was caught having multiple affairs with others, and with said affairs also including involvement by chinese honey pot spies, which is bad when it comes to protecting trade secrets. In another case, take Cornell University and the cornell 7 case, where the inability of 7 men to do the most basic of self control and self discipline, has resulted in their undoing, resulting in needless suffering. In both cases, had the principle of controlling your biology been adopted and implemented, Jensen Huang would not have been made to resign in the first place, and the Cornell 7 case would not have happened. This is why in MGTOW, being able to control your biology, and think with your brain, is very important, and a basic thing that helps all MGTOWs in life.").font(.system(size: 14))
                 }.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
             } label: {
                 Text("Why is controlling your biology brought up?").font(.system(size: 25))
@@ -201,6 +207,17 @@ struct FAQ: View {
             } label: {
                 Text("What about NAWALT/AWALT?").font(.system(size: 25))
             }
+            DisclosureGroup(isExpanded: $isExpanded11) {
+                VStack {
+                    Text("MGTOW is not a patriarchal thing or supportive of the patriarchy because of the fact it is a lifestyle philosophy for men designed to teach them to go their own way, and because of that, does not favour anything other than that. Furthermore, what is well known by many past content creators in MGTOW in MGTOW videos, is the fact that patriarchy and gynocentrism, are not two opposing forces against each other, but rather, that patriarchy is merely a way in which gynocentrism expresses itself with visible male figures of authority, as correctly stated by Liberation Y, and that patriarchy and androcentrism, despite being conflated, are NOT the same. What is also known, is that patriarchy, in that its a form of gynocentrism, furthering both male disposability and the preference for women's interests/wellbeing over men, this is evidenced by the fact that patriarchal societies often force men into the draft, and try to force traditional gender norms of men being protector and provider, despite said roles not being in the interests of men individually, and that resistance to those norms is ostracized. A man in a patriarchy is still expected to protect and provide for women (including dates etc), serve in the draft when ordered to do so, and also, in cases of disaster, even risk death by having to follow and agree to \"Women and children\" first, even if it means not being able to save themselves. Patriarchy is not the best friend of Men or MGTOWs, and anyone who supports it, is not a friend of MGTOW. For more info see Concerned MGTOWs (@ConcernedMGTOW) posts on twitter on the subject, as well as Liberation Y videos.").font(.system(size: 14))
+                }.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
+            } label: {
+                Text("Is MGTOW Patriarchal or supportive of the Patriarchy?").font(.system(size: 25))
+            }
+            /* This particular segment is added because of people like Captain Rusty Rivers and others like him who somehow think patriarchy
+             is the solution and representative of MGTOW, as evidenced by his community post with MGTOW and Patriarchy together on a shield,
+             which has the potential to mislead men on what is the actual position on patriarchy. This segment aims to correct for the
+             disinformation on their part. - Igor MGTOW And Video Games 30-11-2026 */
         }
     }
 }
@@ -301,6 +318,24 @@ struct Websites: View {
                  Link("MGTOW Manifesto (White Paper)", destination: URL(string: "https://https://no-maam.blogspot.com/2001/02/mgtow-manifesto.html")!).font(.system(size: 25))
                  Text("").font(.system(size: 25))
                  */
+            }.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
+        }
+    }
+}
+
+/* This is just the MGTOW Flag view where the MGTOW Flag is shown as a Video waving in the background. It links to Navigation View
+ "Flag." and clicking that will send you here. This is the one Video playing element we have here and I hope that concludes the
+ "Jensen Huang" Update of the app from version 1.0 to 1.5. - Igor MGTOW And Video Games 30-11-2026 */
+
+struct MGTOW_Flag: View {
+    var body: some View {
+        ScrollView {
+            VStack {
+                VideoPlayer(player: AVPlayer(url: Bundle.main.url(forResource: "mgtow_flag_wave_rc", withExtension: "mp4")!))
+                    .frame(width: 365, height: 350)
+                Text("MGTOW Flag.").font(.system(size: 25))
+                /* HEAVILY optimized for the iPhone SE (3rd generation), tends to look horrible on iPad from personal testing, but
+                 still works on both.  User mileage may vary with this feature. */
             }.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
         }
     }
