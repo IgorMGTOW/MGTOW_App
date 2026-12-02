@@ -8,6 +8,7 @@
 import SwiftUI
 
 @main
+
 struct MGTOW_AppApp: App {
     var body: some Scene {
         WindowGroup {

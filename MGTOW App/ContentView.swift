@@ -209,15 +209,15 @@ struct FAQ: View {
             }
             DisclosureGroup(isExpanded: $isExpanded11) {
                 VStack {
-                    Text("MGTOW is not a patriarchal thing or supportive of the patriarchy because of the fact it is a lifestyle philosophy for men designed to teach them to go their own way, and because of that, does not favour anything other than that. Furthermore, what is well known by many past content creators in MGTOW in MGTOW videos, is the fact that patriarchy and gynocentrism, are not two opposing forces against each other, but rather, that patriarchy is merely a way in which gynocentrism expresses itself with visible male figures of authority, as correctly stated by Liberation Y, and that patriarchy and androcentrism, despite being conflated, are NOT the same. What is also known, is that patriarchy, in that its a form of gynocentrism, furthering both male disposability and the preference for women's interests/wellbeing over men, this is evidenced by the fact that patriarchal societies often force men into the draft, and try to force traditional gender norms of men being protector and provider, despite said roles not being in the interests of men individually, and that resistance to those norms is ostracized. A man in a patriarchy is still expected to protect and provide for women (including dates etc), serve in the draft when ordered to do so, and also, in cases of disaster, even risk death by having to follow and agree to \"Women and children\" first, even if it means not being able to save themselves. Patriarchy is not the best friend of Men or MGTOWs, and anyone who supports it, is not a friend of MGTOW. For more info see Concerned MGTOWs (@ConcernedMGTOW) posts on twitter on the subject, as well as Liberation Y videos.").font(.system(size: 14))
+                    Text("MGTOW is not a patriarchal thing or supportive of the patriarchy because of the fact it is a lifestyle philosophy for men designed to teach them to go their own way, and because of that, does not favour anything other than that. Furthermore, what is well known by many past content creators in MGTOW in MGTOW videos, is the fact that patriarchy and gynocentrism, are not two opposing forces against each other, but rather, that patriarchy is merely a way in which gynocentrism expresses itself with visible male figures of authority, as correctly stated by Liberation Y, and that patriarchy and androcentrism, despite being conflated, are NOT the same. What is also known, is that patriarchy, in that its a form of gynocentrism, furthers both male disposability and the preference for women's interests/wellbeing over men, this is evidenced by the fact that patriarchal societies often force men into the draft, and try to force traditional gender norms of men being protector and provider, despite said roles not being in the interests of men individually, and that resistance to those norms is ostracized. A man in a patriarchy is still expected to protect and provide for women (including dates etc), serve in the draft when ordered to do so, and also, in cases of disaster, even risk death by having to follow and agree to \"Women and children\" first, even if it means not being able to save themselves. Patriarchy is not the best friend of Men and MGTOWs, and anyone who supports it, is not a friend of MGTOW. For more info see Concerned MGTOWs (@ConcernedMGTOW) posts on twitter on the subject, as well as Liberation Y videos.").font(.system(size: 14))
                 }.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
             } label: {
                 Text("Is MGTOW Patriarchal or supportive of the Patriarchy?").font(.system(size: 25))
             }
             /* This particular segment is added because of people like Captain Rusty Rivers and others like him who somehow think patriarchy
              is the solution and representative of MGTOW, as evidenced by his community post with MGTOW and Patriarchy together on a shield,
-             which has the potential to mislead men on what is the actual position on patriarchy. This segment aims to correct for the
-             disinformation on their part. - Igor MGTOW And Video Games 30-11-2026 */
+             which has the potential to mislead men on what is the actual MGTOW position on patriarchy when it comes to the philosophy.
+             This segment aims to correct for the disinformation on their part. - Igor MGTOW And Video Games 30-11-2026 */
         }
     }
 }
@@ -331,8 +331,13 @@ struct MGTOW_Flag: View {
     var body: some View {
         ScrollView {
             VStack {
+                #if targetEnvironment(macCatalyst)
+                VideoPlayer(player: AVPlayer(url: Bundle.main.url(forResource: "mgtow_flag_wave_rc", withExtension: "mp4")!))
+                    .frame(width: 800, height: 600)
+                #else
                 VideoPlayer(player: AVPlayer(url: Bundle.main.url(forResource: "mgtow_flag_wave_rc", withExtension: "mp4")!))
                     .frame(width: 365, height: 350)
+                #endif
                 Text("MGTOW Flag.").font(.system(size: 25))
                 /* HEAVILY optimized for the iPhone SE (3rd generation), tends to look horrible on iPad from personal testing, but
                  still works on both.  User mileage may vary with this feature. */
