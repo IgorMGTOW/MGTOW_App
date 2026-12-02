@@ -7,7 +7,7 @@ I wanted to contribute something great to MGTOW, and make something on iOS/iPadO
 
 How to run it?
 
-You can download the .ipa from the releases section of this repo, and sideload it on your iOS/iPadOS device using your sideloading tool of choice, that being SideStore, AltStore, Sideloadly, iloader, ESign, Ksign, or whatever else you use.
+You can download the .ipa from the releases section of this repo, and sideload it on your iOS/iPadOS device using your sideloading tool of choice, that being SideStore, AltStore, Sideloadly, iloader, ESign, Ksign, or whatever else you use if running on iOS/iPadOS, or by running the .app on macOS (you might need to go into System Settings to approve it thoughdue to it not being notarized).
 
 The code in this project is provided as-is and no future updates or support is guaranteed.
 
@@ -31,3 +31,5 @@ Notes: Due to me being an Intel Mac user, this application and its code is NOT o
 And finally, I would like to extend thanks to those who tested, and reviewed the App while it was developed. Thank you for your feedbacking and testing, and for making this possible! - Igor MGTOW 21-11-2026.
 
 UPDATES: In light of recent news regarding Jensen Huang returning to NVIDIA some changes in the app were made to reflect that, also, in light of some claims regarding MGTOW endorsing patriarchy on YouTube, a section in the FAQ was also added to counteract disinformation. Finally, I added a Flag view because I wanted to add our own flag, and have it work in app. Thanks to this I learned about AVKit and VideoPlayer, and managed to use it to make that video. However, this update was done to remedy the aformentioned issues, and complete the app. It is not indicative of general maintenence/support, and no such maintenence, support, or regular updates should be expected, nor will they be provided. As said before, this code and its .ipa binary, is provided as-is, and no future updates or support are guaranteed. Thank you for your understanding. - Igor MGTOW 30-11-2026.
+
+There is also an Mac Catalyst version of the App now and a minor fix was done. Other than that, this is the end of the project as its feature complete now. - Igor MGTOW 02-12-2026.
