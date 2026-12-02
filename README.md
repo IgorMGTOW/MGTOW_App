@@ -7,7 +7,7 @@ I wanted to contribute something great to MGTOW, and make something on iOS/iPadO
 
 How to run it?
 
-You can download the .ipa from the releases section of this repo, and sideload it on your iOS/iPadOS device using your sideloading tool of choice, that being SideStore, AltStore, Sideloadly, iloader, ESign, Ksign, or whatever else you use if running on iOS/iPadOS, or by running the .app on macOS (you might need to go into System Settings to approve it thoughdue to it not being notarized).
+You can download the .ipa from the releases section of this repo, and sideload it on your iOS/iPadOS device using your sideloading tool of choice, that being SideStore, AltStore, Sideloadly, iloader, ESign, Ksign, or whatever else you use if running on iOS/iPadOS, or by running the .app on macOS (you might need to go into System Settings to approve it though due to it not being notarized).
 
 The code in this project is provided as-is and no future updates or support is guaranteed.
 
