@@ -32,4 +32,10 @@ And finally, I would like to extend thanks to those who tested, and reviewed the
 
 UPDATES: In light of recent news regarding Jensen Huang returning to NVIDIA some changes in the app were made to reflect that, also, in light of some claims regarding MGTOW endorsing patriarchy on YouTube, a section in the FAQ was also added to counteract disinformation. Finally, I added a Flag view because I wanted to add our own flag, and have it work in app. Thanks to this I learned about AVKit and VideoPlayer, and managed to use it to make that video. However, this update was done to remedy the aformentioned issues, and complete the app. It is not indicative of general maintenence/support, and no such maintenence, support, or regular updates should be expected, nor will they be provided. As said before, this code and its .ipa binary, is provided as-is, and no future updates or support are guaranteed. Thank you for your understanding. - Igor MGTOW 30-11-2026.
 
-There is also an Mac Catalyst version of the App now and a minor fix was done. Other than that, this is the end of the project as its feature complete now. - Igor MGTOW 02-12-2026.
+There is also an Mac Catalyst version of the App now and a minor fix was done. Other than that, this is the end of the project as its feature complete now. - Igor MGTOW 02-12-2026. 
+
+NOTICES ABOUT FORKS: 
+
+The author of this repo, while welcoming of forks/derivative works being made of the repo, per the Unlicense public domain license, does **NOT** make any endorsements/recommendations as to which forks should or shouldn't be used, and none of the forks and or derivative works made from the repo, constitute its official successor, as per the wishes of the author, Igor MGTOW And Video Games. No recommendation or endorsement will be made for any fork/derivative work of the repo, and the original repo will be preserved for the purposes of credits and attribution. This repo will always be the original repo, and the recommendation of the author, that is, yours truly, would be to always simply decide for yourself which forks you want to use, or if possible, just make your own. Thank you very much for your understanding. - Igor MGTOW 16-12-2026
+
+PS: "Igor MGTOW" and "Igor MGTOW And Video Games" refer to the same person, me, just one has less stuff to type and is thus more convenient.
