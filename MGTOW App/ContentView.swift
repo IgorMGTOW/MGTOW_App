@@ -312,6 +312,8 @@ struct Websites: View {
                 Text("").font(.system(size: 25))
                 Link("MGTOW Blog.", destination: URL(string: "https://mgtow.blog/blog")!).font(.system(size: 25))
                 Text("").font(.system(size: 25))
+                Link("TheRedPill Archive. (Archive)", destination: URL(string: "https://theredarchive.com")!).font(.system(size: 25))
+                Text("").font(.system(size: 25))
                 /* If you have faith that this white paper represents MGTOW, is truly authentic and old, around 2001, include it and
                  remove this comment, the /* */ thing around the code, if not, don't bother and keep as is.
                  
